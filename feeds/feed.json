@@ -1,17 +1,17 @@
 {
-  "description" : "Your home on the internet.",
+  "language" : "en-US",
   "version" : "https://jsonfeed.org/version/1.1",
-  "title" : "Your site name",
-  "items" : [
-
-  ],
-  "feed_url" : "https://mbehan-tester1.github.io/wiz3/feeds/feed.json",
   "home_page_url" : "https://mbehan-tester1.github.io/wiz3",
+  "feed_url" : "https://mbehan-tester1.github.io/wiz3/feeds/feed.json",
   "authors" : [
     {
       "url" : "https://mbehan-tester1.github.io/wiz3",
-      "name" : "Your name here"
+      "name" : "Michael"
     }
   ],
-  "language" : "en-IE"
+  "description" : "Non-bio",
+  "items" : [
+
+  ],
+  "title" : "Michael's site"
 }

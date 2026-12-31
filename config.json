@@ -1,19 +1,9 @@
 {
-  "site" : {
-    "title" : "Your site name",
-    "url" : "https://mbehan-tester1.github.io/wiz3/",
-    "language" : "en-IE",
-    "description" : "Your home on the internet."
-  },
-  "assets" : {
-    "favicon32" : "assets/site/favicons/favicon-32.png",
-    "favicon16" : "assets/site/favicons/favicon-16.png",
-    "appleTouchIcon" : "assets/site/favicons/apple-touch-icon.png",
-    "profilePhoto" : "assets/site/profile-placeholder.jpg",
-    "shortcutIcon" : "assets/site/favicons/favicon.ico"
-  },
   "profile" : {
-    "bio" : "A little about you can go here.",
+    "handle" : "mb2000",
+    "bio" : "Non-bio",
+    "photoAlt" : "A man with a beard and a red jacket smiling in a photo beside a woman in a purple shirt. A window with a blue sky and a landscape is visible in the background.",
+    "location" : "Nunya ",
     "links" : [
       {
         "label" : "RSS",
@@ -26,10 +16,14 @@
         "emoji" : "🛰️"
       }
     ],
-    "photoAlt" : "Placeholder silhouette for your profile photo",
-    "name" : "Your name here",
-    "location" : "Your location",
-    "handle" : ""
+    "name" : "Michael"
+  },
+  "assets" : {
+    "appleTouchIcon" : "assets/site/a23af978-eb8f-45ed-8f49-32c48eef1d47/apple-touch-icon.png",
+    "favicon16" : "assets/site/a23af978-eb8f-45ed-8f49-32c48eef1d47/favicon-16.png",
+    "favicon32" : "assets/site/a23af978-eb8f-45ed-8f49-32c48eef1d47/favicon-32.png",
+    "shortcutIcon" : "assets/site/a23af978-eb8f-45ed-8f49-32c48eef1d47/favicon-32.png",
+    "profilePhoto" : "assets/site/a23af978-eb8f-45ed-8f49-32c48eef1d47/profile.jpg"
   },
   "labels" : {
     "icon" : "icon",
@@ -84,7 +78,7 @@
   "theme" : {
     "fontStylesheet" : "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap",
     "colors" : {
-      "inverseText" : "#f7f2e8",
+      "postText" : "#17191b",
       "surfaceBackground" : "#343536",
       "pageText" : "#f7f2e8",
       "controlHoverBackground" : "rgba(255, 255, 255, 0.12)",
@@ -97,8 +91,8 @@
       "postSurfaceBackground" : "#ffffff",
       "syntaxComment" : "#8b949e",
       "syntaxType" : "#79c0ff",
-      "controlBackground" : "rgba(255, 255, 255, 0.055)",
-      "postText" : "#17191b"
+      "inverseText" : "#f7f2e8",
+      "controlBackground" : "rgba(255, 255, 255, 0.055)"
     },
     "shadows" : {
       "post" : "0 12px 0 rgba(0, 0, 0, 0.16), 0 26px 48px rgba(0, 0, 0, 0.18)",
@@ -112,12 +106,12 @@
       "profileHeadingMobile" : "clamp(2.1rem, 11vw, 3.6rem)",
       "postText" : "clamp(1.3rem, 2.6vw, 1.75rem)",
       "postBody" : "clamp(1.02rem, 1.7vw, 1.22rem)",
-      "supportingText" : "1rem",
       "code" : "0.85rem",
-      "postEmoji" : "3.15rem",
-      "postEmojiMobile" : "2.55rem",
       "defaultText" : "20px",
-      "defaultTextMobile" : "18px"
+      "defaultTextMobile" : "18px",
+      "postEmojiMobile" : "2.55rem",
+      "supportingText" : "1rem",
+      "postEmoji" : "3.15rem"
     },
     "fontFamily" : "\"Source Sans 3\", \"Source Sans Pro\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
     "postBackgrounds" : [
@@ -150,5 +144,11 @@
     "postEmoji" : true,
     "postHoverRotation" : true,
     "postHoverShadow" : true
+  },
+  "site" : {
+    "url" : "https://mbehan-tester1.github.io/wiz3/",
+    "title" : "Michael's site",
+    "language" : "en-US",
+    "description" : "Non-bio"
   }
 }
